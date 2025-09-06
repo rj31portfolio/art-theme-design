@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Regalia — Header (Replica, Responsive)</title>
+   <link href="https://fonts.googleapis.com/css2?family=Megrim&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Top promo bar -->
+  <div class="topbar">
+    <div class="left">Monday - Friday &nbsp;&nbsp; 09:00 AM - 11:00PM</div>
+    <div class="promo-wrap">
+      <div class="promo">% Offer Portrait Code : PORT456 &nbsp;&nbsp; 25% Offer On Oil Painting Use Code : OIL25</div>
+    </div>
+    <div class="right">Faq &nbsp;&nbsp; Contact &nbsp;&nbsp; About Us</div>
+  </div>
+
+  <!-- Main nav -->
+  <header class="nav" role="banner" style="--nav-height:68px;">
+    <div class="nav-inner">
+
+      <!-- hamburger (mobile) -->
+      <button id="hamburger" class="hamburger" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3zM3 11h18v2H3zM3 16h18v2H3z"/></svg>
+      </button>
+
+      <nav class="nav-left" aria-label="Primary navigation">
+        <a href="#">Home ▾</a>
+        <a href="#">Shop ▾</a>
+        <a href="#">About</a>
+        <a href="#">Blog ▾</a>
+        <a href="#">Pages ▾</a>
+        <a href="#">Gift Card</a>
+      </nav>
+
+      <div class="logo" aria-label="Site logo">
+        <a href="#" class="brand">
+          <span class="mark" aria-hidden="true"></span>
+          <span class="name">Regalia</span>
+        </a>
+      </div>
+
+      <div class="nav-right">
+        <button class="icon-btn" title="Account">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.4c-3.1 0-9.2 1.6-9.2 4.8V22h18.4v-2.8c0-3.2-6.1-4.8-9.2-4.8z"/></svg>
+        </button>
+
+        <button class="icon-btn" title="Cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h-2l-1 2v2h2l3.6 7.6-1.4 2.4c-.2.4 0 .9.4 1.1.4.2.9 0 1.1-.4L14 16h5v-2H9.2L7 6z"/></svg>
+          <span class="badge">0</span>
+        </button>
+
+        <button class="icon-btn" title="Wishlist">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.9-9.5-7.3C-1.2 9.7 3.5 4 8.7 6.1 10.5 7 12 9 12 9s1.5-2 3.3-2.9C20.5 4 25.2 9.7 21.5 13.7 19.5 16.1 12 21 12 21z"/></svg>
+          <span class="badge">1</span>
+        </button>
+      </div>
+
+      <!-- mobile menu (hidden by default) -->
+      <div id="mobileMenu" class="mobile-menu" role="menu" aria-hidden="true">
+        <a href="#" role="menuitem">Home</a>
+        <a href="#" role="menuitem">Shop</a>
+        <a href="#" role="menuitem">About</a>
+        <a href="#" role="menuitem">Blog</a>
+        <a href="#" role="menuitem">Pages </a>
+        <a href="#" role="menuitem">Gift Card</a>
+      </div>
+
+    </div>
+  </header>
+  <!--Banner -->
+    <section class="slider" id="slider">
+    <div class="slides">
+      <!-- Slide 1 -->
+      <article class="slide active" data-title="Global Art Fair" data-subtitle="Admiring Arts">
+        <div class="bg"
+          style="background-image:url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=1800&auto=format&fit=crop');">
+        </div>
+        <div class="scrim"></div>
+        <div class="content">
+          <div class="kicker">Exhibit . Connect . Inspire</div>
+          <h1 class="title">Global Art Fair</h1>
+          <h2 class="subtitle">Admiring Arts</h2>
+        </div>
+      </article>
+
+      <!-- Slide 2 -->
+      <article class="slide" data-title="Modern Installations" data-subtitle="Immersive Spaces">
+        <div class="bg"
+          style="background-image:url('https://images.unsplash.com/photo-1512757776210-4f23ad1f6f48?q=80&w=1800&auto=format&fit=crop');">
+        </div>
+        <div class="scrim"></div>
+        <div class="content">
+          <div class="kicker">New Media • Sculpture • Light</div>
+          <h1 class="title">Modern Installations</h1>
+          <h2 class="subtitle">Immersive Spaces</h2>
+        </div>
+      </article>
+
+      <!-- Slide 3 -->
+      <article class="slide" data-title="Street Art Stories" data-subtitle="Colors of the City">
+        <div class="bg"
+          style="background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1800&auto=format&fit=crop');">
+        </div>
+        <div class="scrim"></div>
+        <div class="content">
+          <div class="kicker">Murals • Walls • Culture</div>
+          <h1 class="title">Street Art Stories</h1>
+          <h2 class="subtitle">Colors of the City</h2>
+        </div>
+      </article>
+    </div>
+
+    <div class="scroll-circle"><span>Scroll<br />Down</span></div>
+
+    <div class="scroll-indicator">
+      <button class="btn" id="prev" aria-label="Previous slide">&#8592;</button>
+      <button class="btn" id="next" aria-label="Next slide">&#8594;</button>
+    </div>
+
+    <div class="dots" id="dots"></div>
+  </section>
+
+<!--Text Section-->
+<section class="wrap">
+    <h1 class="hero-head">
+      Best Time To Explore Our Art Collections
+      <br>
+      At Our Online Gallery <span class="chip"
+        style="background-image:url('https://images.unsplash.com/photo-1620327468530-02129b3c6b88?q=80&w=400');"></span>
+      The Place Where You Can Buy
+      <br>
+      Affordable Art & Paintings <span class="chip"
+        style="background-image:url('https://images.unsplash.com/photo-1508341591423-4347099e1f19?q=80&w=400');"></span>
+      Of Famous Artist
+    </h1>
+
+    <div class="features">
+      <div class="feat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#d65050" stroke-width="1.6" stroke-linecap="round"
+          stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 12l2-2 4 4L21 4" />
+          <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+        </svg>
+        <div class="label">GET FREE QUOTE</div>
+      </div>
+
+      <div class="feat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#d65050" stroke-width="1.6" stroke-linecap="round"
+          stroke-linejoin="round">
+          <circle cx="12" cy="12" r="4" />
+          <path d="M3.05 13a9 9 0 0 1 17.9 0" />
+          <path d="M21 13a9 9 0 0 1-18 0" />
+        </svg>
+        <div class="label">DISCOVER ARTIST</div>
+      </div>
+
+      <div class="feat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#d65050" stroke-width="1.6" stroke-linecap="round"
+          stroke-linejoin="round">
+          <path d="M4 19.5V6a2 2 0 0 1 2-2h7" />
+          <path d="M8 6h12v13.5a1.5 1.5 0 0 1-1.5 1.5H9.5A1.5 1.5 0 0 1 8 19.5V6z" />
+          <path d="M12 10h4" />
+        </svg>
+        <div class="label">ART COLLECTIONS</div>
+      </div>
+
+      <div class="feat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#d65050" stroke-width="1.6" stroke-linecap="round"
+          stroke-linejoin="round">
+          <path d="M12 20l9-5-9-5-9 5 9 5z" />
+          <path d="M12 12l9-5-9-5-9 5 9 5z" />
+        </svg>
+        <div class="label">PREMIUM ARTS</div>
+      </div>
+
+      <div class="feat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#d65050" stroke-width="1.6" stroke-linecap="round"
+          stroke-linejoin="round">
+          <rect x="2" y="7" width="20" height="14" rx="2" />
+          <path d="M16 3v4M8 3v4M2 11h20" />
+        </svg>
+        <div class="label">3D VIRTUAL STORE</div>
+      </div>
+    </div>
+  </section>
+
+    <section class="wrap" style="background: #f14343;">
+    <h2 class="heading">CHOOSE YOUR ART STYLE</h2>
+    <p class="subhead">Tellus elementum sagittis vitae et leo duis ut diam quam. Maecenas ultricies mi eget mauris. In
+      fermentum et sollicitudin ac orci phasellus egestas.</p>
+
+    <div class="grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600" alt="Realism">
+        <h3>REALISM</h3>
+        <p>12 Paintings</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1504196606672-aef5c9cefc92?w=600" alt="Portrait">
+        <h3>PORTRAIT</h3>
+        <p>35 Paintings</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1504208434309-cb69f4fe52b0?w=600" alt="Animal">
+        <h3>ANIMAL</h3>
+        <p>15 Paintings</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1470115636492-6d2b56f9146d?w=600" alt="Nature">
+        <h3>NATURE</h3>
+        <p>24 Paintings</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=600" alt="Abstract">
+        <h3>ABSTRACT</h3>
+        <p>30 Paintings</p>
+      </div>
+    </div>
+
+    <div class="ticker"><span>* Free Yearly Art Exhibition Pass * Free Painting *</span></div>
+  </section>
+
+   <section class="wrap">
+    <h2 class="heading">Our New Arts</h2>
+    <p class="sub">Commodo elit at imperdiet dui accumsan sit. Massa tincidunt nunc pulvinar sapien et ligula
+      ullamcorper malesuada.</p>
+
+    <div class="grid">
+      <!-- Card 1 -->
+      <article class="card">
+        <div class="figure ratio">
+          <span class="badge">Sale</span>
+          <div class="actions">
+            <button class="btn-ico" title="Wishlist" aria-label="Wishlist">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 22l7.8-8.6 1-1a5.5 5.5 0 0 0 0-7.8z" />
+              </svg>
+            </button>
+            <button class="btn-ico" title="Compare" aria-label="Compare">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 3H3" />
+                <path d="M7 7v14" />
+                <path d="M17 3v14" />
+                <path d="M21 17H3" />
+              </svg>
+            </button>
+          </div>
+          <img class="img main" src="https://images.unsplash.com/photo-1504196606672-aef5c9cefc92?w=900"
+            alt="Vibrant Artwork">
+          <img class="img hover" src="https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=900"
+            alt="Vibrant Artwork (alt)">
+        </div>
+        <h3 class="title">Vibrant Artwork</h3>
+        <p class="price"><span class="old">$45.40</span><span class="new">$45.30</span></p>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="card">
+        <div class="figure ratio">
+          <span class="badge">Sale</span>
+          <img class="img main" src="https://images.unsplash.com/photo-1600585154511-8f12f720f2e1?w=900"
+            alt="Living Room Floral Painting">
+          <img class="img hover" src="https://images.unsplash.com/photo-1529101091764-c3526daf38fe?w=900"
+            alt="Living Room Floral Painting (alt)">
+        </div>
+        <h3 class="title">Living Room Floral Painting</h3>
+        <p class="price"><span class="old">$41.25</span><span class="new">$41.20</span></p>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="card">
+        <div class="figure ratio">
+          <span class="badge">Sale</span>
+          <img class="img main" src="https://images.unsplash.com/photo-1512295767273-ac109ac3acfa?w=900"
+            alt="Cute Bunny Oil Painting">
+          <img class="img hover" src="https://images.unsplash.com/photo-1512295767273-ac109ac3acfa?w=900&sat=-50"
+            alt="Cute Bunny Oil Painting (alt)">
+        </div>
+        <h3 class="title">Cute Bunny Oil Painting</h3>
+        <p class="price"><span class="old">$54.70</span><span class="new">$54.65</span></p>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="card">
+        <div class="figure ratio">
+          <span class="badge">Sale</span>
+          <img class="img main" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900"
+            alt="Coastal City Art">
+          <img class="img hover" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900&sat=50"
+            alt="Coastal City Art (alt)">
+        </div>
+        <h3 class="title">Coastal City Art</h3>
+        <p class="price"><span class="old">$50.25</span><span class="new">$50.30</span></p>
+      </article>
+
+    </div>
+  </section>
+<!--counter -->
+ <div class="wrap">
+    <section class="deal">
+      <!-- Timer -->
+      <div class="timer" id="deal-timer" data-deadline="2025-12-31T23:59:59">
+        <div class="timer-grid">
+          <div class="cell">
+            <div class="num" data-part="days">13</div>
+            <div class="lab">Days</div>
+          </div>
+          <div class="cell">
+            <div class="num" data-part="hours">14</div>
+            <div class="lab">Hrs</div>
+          </div>
+          <div class="cell">
+            <div class="num" data-part="mins">36</div>
+            <div class="lab">Mins</div>
+          </div>
+          <div class="cell">
+            <div class="num" data-part="secs">31</div>
+            <div class="lab">Secs</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copy -->
+      <div class="copy">
+        <h2>Now Or Never Deal — Get 50% On Oil Painting</h2>
+        <a class="cta" href="#">Shop Now</a>
+      </div>
+
+      <!-- Frames -->
+      <div class="frames" aria-hidden="true">
+        <div class="frame f1"><img src="https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?w=900" alt="">
+        </div>
+        <div class="frame f2"><img src="https://images.unsplash.com/photo-1495567720989-cebdbdd97913?w=900" alt="">
+        </div>
+        <div class="frame f3" style="border-color:#c79660"><img
+            src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=900" alt=""></div>
+      </div>
+    </section>
+  </div>
+  
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand / Newsletter -->
+        <div>
+          <div class="brand">
+            <div class="logo"><i class="fa-solid fa-gem" style="color:#fff"></i></div>
+            <h3>REGALIA</h3>
+          </div>
+          <p class="blurb">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce suscipit mollis odio leo ut ex
+            viverra mollis.</p>
+          <form class="newsletter" onsubmit="event.preventDefault();alert('Subscribed!');">
+            <input type="email" placeholder="Enter your mail ID" required />
+            <button aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+          </form>
+          <div class="tiny-note">No spam, we hate it more than you do.</div>
+        </div>
+
+        <!-- Useful Links -->
+        <div class="col">
+          <h4>USEFUL LINKS</h4>
+          <nav class="links">
+            <a href="#">Track Order</a>
+            <a href="#">Delivery & Return</a>
+            <a href="#">Gift Vouchers</a>
+            <a href="#">Careers</a>
+            <a href="#">Mobile Apps</a>
+            <a href="#">Investor Site</a>
+          </nav>
+        </div>
+
+        <!-- About -->
+        <div class="col">
+          <h4>ABOUT REGALIA</h4>
+          <nav class="links">
+            <a href="#">Our Company</a>
+            <a href="#">Accessibility</a>
+            <a href="#">Store Directory</a>
+            <a href="#">Terms of Use</a>
+            <a href="#">Privacy Policy</a>
+          </nav>
+        </div>
+
+        <!-- Social / Contact -->
+        <div class="col">
+          <h4>SOCIAL MEDIA</h4>
+          <div class="contact">
+            <div class="row"><i class="fa-solid fa-location-dot"></i><span>No: 58 A, East Madison
+                Street,<br />Baltimore, MD, USA 4508</span></div>
+            <div class="row"><i class="fa-solid fa-phone"></i><span>+000 123 456789</span></div>
+            <div class="row"><i class="fa-solid fa-envelope"></i><span>info@example.com</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="payments">
+        <!-- Replace with your actual payment logos (SVG/PNG). Pills are placeholders. -->
+        <div class="pill">Visa</div>
+        <div class="pill">Mastercard</div>
+        <div class="pill">Amex</div>
+        <div class="pill">Apple Pay</div>
+        <div class="pill">Skrill</div>
+        <div class="pill">PayPal</div>
+      </div>
+
+      <div class="bottom" style="margin-top:16px">
+        <div>© <span id="y"></span> Regalia Site — All rights reserved</div>
+        <div class="social">
+          <a href="#">Instagram</a>
+          <a href="#">Twitter</a>
+          <a href="#">Facebook</a>
+          <a href="#">Threads</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="float-knob" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+  </body>
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+  <script src="assets/js/custom.js"></script>
+</html>
